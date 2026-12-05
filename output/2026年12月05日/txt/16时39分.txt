@@ -1,0 +1,13 @@
+github
+1. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+2. bitcoin / bitcoin [URL:https://github.com/bitcoin/bitcoin]
+3. thesysdev / openui [URL:https://github.com/thesysdev/openui]
+4. andrewyng / openworker [URL:https://github.com/andrewyng/openworker]
+5. Universidade-Livre / ciencia-da-computacao [URL:https://github.com/Universidade-Livre/ciencia-da-computacao]
+6. ravindu644 / Droidspaces-OSS [URL:https://github.com/ravindu644/Droidspaces-OSS]
+7. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+8. Infisical / infisical [URL:https://github.com/Infisical/infisical]
+9. cursor / plugins [URL:https://github.com/cursor/plugins]
+10. ChromeDevTools / chrome-devtools-mcp [URL:https://github.com/ChromeDevTools/chrome-devtools-mcp]
+11. TauricResearch / TradingAgents [URL:https://github.com/TauricResearch/TradingAgents]
+
