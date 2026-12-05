@@ -1,0 +1,16 @@
+github
+1. Infisical / infisical [URL:https://github.com/Infisical/infisical]
+2. jundot / omlx [URL:https://github.com/jundot/omlx]
+3. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+4. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+5. bitcoin / bitcoin [URL:https://github.com/bitcoin/bitcoin]
+6. Niko1221 / Strata [URL:https://github.com/Niko1221/Strata]
+7. ggml-org / llama.cpp [URL:https://github.com/ggml-org/llama.cpp]
+8. cursor / plugins [URL:https://github.com/cursor/plugins]
+9. thesysdev / openui [URL:https://github.com/thesysdev/openui]
+10. Alishahryar1 / free-claude-code [URL:https://github.com/Alishahryar1/free-claude-code]
+11. figma / mcp-server-guide [URL:https://github.com/figma/mcp-server-guide]
+12. ChromeDevTools / chrome-devtools-mcp [URL:https://github.com/ChromeDevTools/chrome-devtools-mcp]
+13. VoltAgent / awesome-design-md [URL:https://github.com/VoltAgent/awesome-design-md]
+14. ArnasDon / wacrm [URL:https://github.com/ArnasDon/wacrm]
+
