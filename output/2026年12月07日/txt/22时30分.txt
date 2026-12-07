@@ -1,0 +1,18 @@
+github
+1. RinDig / icm-architect [URL:https://github.com/RinDig/icm-architect]
+2. Niko1221 / Strata [URL:https://github.com/Niko1221/Strata]
+3. bitcoin / bitcoin [URL:https://github.com/bitcoin/bitcoin]
+4. thesysdev / openui [URL:https://github.com/thesysdev/openui]
+5. Infisical / infisical [URL:https://github.com/Infisical/infisical]
+6. jesdga95 / basalt [URL:https://github.com/jesdga95/basalt]
+7. magnitudedev / magnitude [URL:https://github.com/magnitudedev/magnitude]
+8. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+9. jundot / omlx [URL:https://github.com/jundot/omlx]
+10. lukasz-madon / awesome-remote-job [URL:https://github.com/lukasz-madon/awesome-remote-job]
+11. flectar / mail [URL:https://github.com/flectar/mail]
+12. jackwener / OpenCLI [URL:https://github.com/jackwener/OpenCLI]
+13. ChromeDevTools / chrome-devtools-mcp [URL:https://github.com/ChromeDevTools/chrome-devtools-mcp]
+14. avelino / awesome-go [URL:https://github.com/avelino/awesome-go]
+15. tt-a1i / archify [URL:https://github.com/tt-a1i/archify]
+16. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+
