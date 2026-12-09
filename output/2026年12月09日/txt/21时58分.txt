@@ -1,0 +1,15 @@
+github
+1. ChromeDevTools / chrome-devtools-mcp [URL:https://github.com/ChromeDevTools/chrome-devtools-mcp]
+2. magnitudedev / magnitude [URL:https://github.com/magnitudedev/magnitude]
+3. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+4. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+5. hindsightai / hindsight [URL:https://github.com/hindsightai/hindsight]
+6. ruvnet / ruflo [URL:https://github.com/ruvnet/ruflo]
+7. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+8. PurpleDoubleD / locally-uncensored [URL:https://github.com/PurpleDoubleD/locally-uncensored]
+9. langbot-app / LangBot [URL:https://github.com/langbot-app/LangBot]
+10. ethanplusai / sellbird [URL:https://github.com/ethanplusai/sellbird]
+11. rancher / rancher [URL:https://github.com/rancher/rancher]
+12. XiaomingX / ai-money-maker-handbook [URL:https://github.com/XiaomingX/ai-money-maker-handbook]
+13. elastic / elasticsearch [URL:https://github.com/elastic/elasticsearch]
+
