@@ -1,0 +1,14 @@
+github
+1. magnitudedev / magnitude [URL:https://github.com/magnitudedev/magnitude]
+2. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+3. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+4. hindsightai / hindsight [URL:https://github.com/hindsightai/hindsight]
+5. ruvnet / ruflo [URL:https://github.com/ruvnet/ruflo]
+6. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+7. PurpleDoubleD / locally-uncensored [URL:https://github.com/PurpleDoubleD/locally-uncensored]
+8. langbot-app / LangBot [URL:https://github.com/langbot-app/LangBot]
+9. ethanplusai / sellbird [URL:https://github.com/ethanplusai/sellbird]
+10. rancher / rancher [URL:https://github.com/rancher/rancher]
+11. XiaomingX / ai-money-maker-handbook [URL:https://github.com/XiaomingX/ai-money-maker-handbook]
+12. elastic / elasticsearch [URL:https://github.com/elastic/elasticsearch]
+
