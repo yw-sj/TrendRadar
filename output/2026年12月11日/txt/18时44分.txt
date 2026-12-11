@@ -1,0 +1,14 @@
+github
+1. langbot-app / LangBot [URL:https://github.com/langbot-app/LangBot]
+2. magnitudedev / magnitude [URL:https://github.com/magnitudedev/magnitude]
+3. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+4. forcedotcom / sf-skills [URL:https://github.com/forcedotcom/sf-skills]
+5. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+6. hindsightai / hindsight [URL:https://github.com/hindsightai/hindsight]
+7. XiaomingX / ai-money-maker-handbook [URL:https://github.com/XiaomingX/ai-money-maker-handbook]
+8. zed-industries / gpui [URL:https://github.com/zed-industries/gpui]
+9. koala73 / worldmonitor [URL:https://github.com/koala73/worldmonitor]
+10. MiniMax-AI / minimax-code [URL:https://github.com/MiniMax-AI/minimax-code]
+11. elastic / elasticsearch [URL:https://github.com/elastic/elasticsearch]
+12. PurpleDoubleD / locally-uncensored [URL:https://github.com/PurpleDoubleD/locally-uncensored]
+
