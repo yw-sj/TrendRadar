@@ -1,0 +1,17 @@
+github
+1. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+2. cloudflare / security-audit-skill [URL:https://github.com/cloudflare/security-audit-skill]
+3. langbot-app / LangBot [URL:https://github.com/langbot-app/LangBot]
+4. koala73 / worldmonitor [URL:https://github.com/koala73/worldmonitor]
+5. KKKKhazix / khazix-skills [URL:https://github.com/KKKKhazix/khazix-skills]
+6. hindsightai / hindsight [URL:https://github.com/hindsightai/hindsight]
+7. forcedotcom / sf-skills [URL:https://github.com/forcedotcom/sf-skills]
+8. MiniMax-AI / minimax-code [URL:https://github.com/MiniMax-AI/minimax-code]
+9. MervinPraison / PraisonAI [URL:https://github.com/MervinPraison/PraisonAI]
+10. DietrichGebert / ponytail [URL:https://github.com/DietrichGebert/ponytail]
+11. weave-os / router [URL:https://github.com/weave-os/router]
+12. PathOfBuildingCommunity / PathOfBuilding-PoE2 [URL:https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2]
+13. XiaomingX / ai-money-maker-handbook [URL:https://github.com/XiaomingX/ai-money-maker-handbook]
+14. zed-industries / gpui [URL:https://github.com/zed-industries/gpui]
+15. xtool-org / xtool [URL:https://github.com/xtool-org/xtool]
+
