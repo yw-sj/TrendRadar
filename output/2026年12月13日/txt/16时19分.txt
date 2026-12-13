@@ -1,0 +1,14 @@
+github
+1. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+2. zed-industries / gpui [URL:https://github.com/zed-industries/gpui]
+3. langbot-app / LangBot [URL:https://github.com/langbot-app/LangBot]
+4. BaaRai / ARTEX [URL:https://github.com/BaaRai/ARTEX]
+5. PathOfBuildingCommunity / PathOfBuilding-PoE2 [URL:https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2]
+6. cloudflare / security-audit-skill [URL:https://github.com/cloudflare/security-audit-skill]
+7. koala73 / worldmonitor [URL:https://github.com/koala73/worldmonitor]
+8. CopilotKit / OpenBot [URL:https://github.com/CopilotKit/OpenBot]
+9. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+10. DietrichGebert / ponytail [URL:https://github.com/DietrichGebert/ponytail]
+11. weave-os / router [URL:https://github.com/weave-os/router]
+12. twobirdsfly / Hentai-Park [URL:https://github.com/twobirdsfly/Hentai-Park]
+
