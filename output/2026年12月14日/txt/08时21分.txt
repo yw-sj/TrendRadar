@@ -1,0 +1,14 @@
+github
+1. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+2. DietrichGebert / ponytail [URL:https://github.com/DietrichGebert/ponytail]
+3. cloudflare / security-audit-skill [URL:https://github.com/cloudflare/security-audit-skill]
+4. twobirdsfly / Hentai-Park [URL:https://github.com/twobirdsfly/Hentai-Park]
+5. koala73 / worldmonitor [URL:https://github.com/koala73/worldmonitor]
+6. KeygraphHQ / shannon [URL:https://github.com/KeygraphHQ/shannon]
+7. AlexsJones / llmfit [URL:https://github.com/AlexsJones/llmfit]
+8. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+9. shiyu-coder / Kronos [URL:https://github.com/shiyu-coder/Kronos]
+10. MervinPraison / PraisonAI [URL:https://github.com/MervinPraison/PraisonAI]
+11. antoniaci / blackbird [URL:https://github.com/antoniaci/blackbird]
+12. abhinavxd / libredesk [URL:https://github.com/abhinavxd/libredesk]
+
