@@ -1,0 +1,15 @@
+github
+1. heygen-com / hyperframes [URL:https://github.com/heygen-com/hyperframes]
+2. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+3. abhinavxd / libredesk [URL:https://github.com/abhinavxd/libredesk]
+4. horizon-rust / horizon [URL:https://github.com/horizon-rust/horizon]
+5. openai / skills [URL:https://github.com/openai/skills]
+6. Alishahryar1 / free-claude-code [URL:https://github.com/Alishahryar1/free-claude-code]
+7. twobirdsfly / Hentai-Park [URL:https://github.com/twobirdsfly/Hentai-Park]
+8. AlexsJones / llmfit [URL:https://github.com/AlexsJones/llmfit]
+9. KeygraphHQ / shannon [URL:https://github.com/KeygraphHQ/shannon]
+10. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+11. qbittorrent / qBittorrent [URL:https://github.com/qbittorrent/qBittorrent]
+12. openai / openai-cookbook [URL:https://github.com/openai/openai-cookbook]
+13. Genymobile / scrcpy [URL:https://github.com/Genymobile/scrcpy]
+
