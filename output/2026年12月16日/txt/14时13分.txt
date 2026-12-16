@@ -1,0 +1,13 @@
+github
+1. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+2. heygen-com / hyperframes [URL:https://github.com/heygen-com/hyperframes]
+3. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+4. horizon-rust / horizon [URL:https://github.com/horizon-rust/horizon]
+5. twobirdsfly / Hentai-Park [URL:https://github.com/twobirdsfly/Hentai-Park]
+6. obra / superpowers [URL:https://github.com/obra/superpowers]
+7. mksglu / context-mode [URL:https://github.com/mksglu/context-mode]
+8. shiyu-coder / Kronos [URL:https://github.com/shiyu-coder/Kronos]
+9. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+10. danieldaeschle / rusty-teams [URL:https://github.com/danieldaeschle/rusty-teams]
+11. openai / plugins [URL:https://github.com/openai/plugins]
+
