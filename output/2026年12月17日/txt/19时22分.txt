@@ -1,0 +1,13 @@
+github
+1. openai / plugins [URL:https://github.com/openai/plugins]
+2. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+3. shanraisshan / claude-code-best-practice [URL:https://github.com/shanraisshan/claude-code-best-practice]
+4. google-gemini / gemini-skills [URL:https://github.com/google-gemini/gemini-skills]
+5. danieldaeschle / rusty-teams [URL:https://github.com/danieldaeschle/rusty-teams]
+6. gofiber / fiber [URL:https://github.com/gofiber/fiber]
+7. commaai / openpilot [URL:https://github.com/commaai/openpilot]
+8. aquasecurity / trivy [URL:https://github.com/aquasecurity/trivy]
+9. Zaneris / passenger [URL:https://github.com/Zaneris/passenger]
+10. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+11. obra / superpowers [URL:https://github.com/obra/superpowers]
+
