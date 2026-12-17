@@ -1,0 +1,14 @@
+github
+1. openai / plugins [URL:https://github.com/openai/plugins]
+2. danieldaeschle / rusty-teams [URL:https://github.com/danieldaeschle/rusty-teams]
+3. heygen-com / hyperframes [URL:https://github.com/heygen-com/hyperframes]
+4. shanraisshan / claude-code-best-practice [URL:https://github.com/shanraisshan/claude-code-best-practice]
+5. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+6. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+7. Zaneris / passenger [URL:https://github.com/Zaneris/passenger]
+8. horizon-rust / horizon [URL:https://github.com/horizon-rust/horizon]
+9. jamwithai / production-agentic-rag-course [URL:https://github.com/jamwithai/production-agentic-rag-course]
+10. vllm-project / vllm-ascend [URL:https://github.com/vllm-project/vllm-ascend]
+11. aquasecurity / trivy [URL:https://github.com/aquasecurity/trivy]
+12. gofiber / fiber [URL:https://github.com/gofiber/fiber]
+
