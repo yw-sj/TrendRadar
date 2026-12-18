@@ -1,0 +1,15 @@
+github
+1. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+2. Leonxlnx / cinetic [URL:https://github.com/Leonxlnx/cinetic]
+3. openai / plugins [URL:https://github.com/openai/plugins]
+4. php / php-src [URL:https://github.com/php/php-src]
+5. google-gemini / gemini-skills [URL:https://github.com/google-gemini/gemini-skills]
+6. commaai / openpilot [URL:https://github.com/commaai/openpilot]
+7. shanraisshan / claude-code-best-practice [URL:https://github.com/shanraisshan/claude-code-best-practice]
+8. obra / superpowers [URL:https://github.com/obra/superpowers]
+9. unitycatalog / unitycatalog [URL:https://github.com/unitycatalog/unitycatalog]
+10. fastrepl / anarlog [URL:https://github.com/fastrepl/anarlog]
+11. aquasecurity / trivy [URL:https://github.com/aquasecurity/trivy]
+12. vllm-project / vllm-ascend [URL:https://github.com/vllm-project/vllm-ascend]
+13. NVIDIA / physicsnemo [URL:https://github.com/NVIDIA/physicsnemo]
+
