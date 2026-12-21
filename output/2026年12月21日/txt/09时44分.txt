@@ -1,0 +1,16 @@
+github
+1. google / GNM [URL:https://github.com/google/GNM]
+2. HiveForensics-AI / knolo-core [URL:https://github.com/HiveForensics-AI/knolo-core]
+3. Leonxlnx / cinetic [URL:https://github.com/Leonxlnx/cinetic]
+4. ag-ui-protocol / ag-ui [URL:https://github.com/ag-ui-protocol/ag-ui]
+5. 1jehuang / jcode [URL:https://github.com/1jehuang/jcode]
+6. antirez / ds4 [URL:https://github.com/antirez/ds4]
+7. sickn33 / agentic-awesome-skills [URL:https://github.com/sickn33/agentic-awesome-skills]
+8. google-research / harness2 [URL:https://github.com/google-research/harness2]
+9. SnailSploit / Claude-Red [URL:https://github.com/SnailSploit/Claude-Red]
+10. fastrepl / anarlog [URL:https://github.com/fastrepl/anarlog]
+11. immich-app / immich [URL:https://github.com/immich-app/immich]
+12. openhackai / OpenHack [URL:https://github.com/openhackai/OpenHack]
+13. ZigZagBoi1 / V14.00-v14.23-Research [URL:https://github.com/ZigZagBoi1/V14.00-v14.23-Research]
+14. debpalash / VoiceStudio [URL:https://github.com/debpalash/VoiceStudio]
+
