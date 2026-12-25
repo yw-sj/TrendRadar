@@ -1,0 +1,17 @@
+github
+1. Thysrael / Horizon [URL:https://github.com/Thysrael/Horizon]
+2. ccch1mneyyy / dsh-Go [URL:https://github.com/ccch1mneyyy/dsh-Go]
+3. google-gemini / demolab [URL:https://github.com/google-gemini/demolab]
+4. alibaba / open-code-review [URL:https://github.com/alibaba/open-code-review]
+5. mlflow / mlflow [URL:https://github.com/mlflow/mlflow]
+6. nextlevelbuilder / ui-ux-pro-max-skill [URL:https://github.com/nextlevelbuilder/ui-ux-pro-max-skill]
+7. kalil0321 / reverse-api-engineer [URL:https://github.com/kalil0321/reverse-api-engineer]
+8. Gamer92000 / echo-dot-assist [URL:https://github.com/Gamer92000/echo-dot-assist]
+9. ccch1mneyyy / dsh-TUI [URL:https://github.com/ccch1mneyyy/dsh-TUI]
+10. pydantic / monty [URL:https://github.com/pydantic/monty]
+11. armanlife / arman-vpn-client [URL:https://github.com/armanlife/arman-vpn-client]
+12. thesysdev / openui [URL:https://github.com/thesysdev/openui]
+13. BerriAI / litellm [URL:https://github.com/BerriAI/litellm]
+14. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+15. pingdotgg / t3code [URL:https://github.com/pingdotgg/t3code]
+
