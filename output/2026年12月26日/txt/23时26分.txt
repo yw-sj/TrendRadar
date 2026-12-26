@@ -1,0 +1,16 @@
+github
+1. Thysrael / Horizon [URL:https://github.com/Thysrael/Horizon]
+2. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+3. nextlevelbuilder / ui-ux-pro-max-skill [URL:https://github.com/nextlevelbuilder/ui-ux-pro-max-skill]
+4. google / or-tools [URL:https://github.com/google/or-tools]
+5. kalil0321 / reverse-api-engineer [URL:https://github.com/kalil0321/reverse-api-engineer]
+6. anthropics / claude-code-action [URL:https://github.com/anthropics/claude-code-action]
+7. thesysdev / openui [URL:https://github.com/thesysdev/openui]
+8. alibaba / open-code-review [URL:https://github.com/alibaba/open-code-review]
+9. google-gemini / demolab [URL:https://github.com/google-gemini/demolab]
+10. future-agi / future-agi [URL:https://github.com/future-agi/future-agi]
+11. sergebulaev / linkedin-skills [URL:https://github.com/sergebulaev/linkedin-skills]
+12. meta / astryx [URL:https://github.com/meta/astryx]
+13. RxinnotRstar / Rxinns-video-museum [URL:https://github.com/RxinnotRstar/Rxinns-video-museum]
+14. opendatalab / MinerU [URL:https://github.com/opendatalab/MinerU]
+
