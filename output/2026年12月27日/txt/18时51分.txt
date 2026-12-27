@@ -1,0 +1,13 @@
+github
+1. Thysrael / Horizon [URL:https://github.com/Thysrael/Horizon]
+2. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+3. Panniantong / Agent-Reach [URL:https://github.com/Panniantong/Agent-Reach]
+4. sergebulaev / linkedin-skills [URL:https://github.com/sergebulaev/linkedin-skills]
+5. google / or-tools [URL:https://github.com/google/or-tools]
+6. opendatalab / MinerU [URL:https://github.com/opendatalab/MinerU]
+7. google-gemini / demolab [URL:https://github.com/google-gemini/demolab]
+8. openai / whisper [URL:https://github.com/openai/whisper]
+9. HeyPuter / everything [URL:https://github.com/HeyPuter/everything]
+10. lusor-ai / lusor [URL:https://github.com/lusor-ai/lusor]
+11. NVIDIA / warp [URL:https://github.com/NVIDIA/warp]
+
