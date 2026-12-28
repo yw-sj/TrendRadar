@@ -1,0 +1,13 @@
+github
+1. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+2. Thysrael / Horizon [URL:https://github.com/Thysrael/Horizon]
+3. thisnick / agent-wechat [URL:https://github.com/thisnick/agent-wechat]
+4. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+5. NVIDIA / warp [URL:https://github.com/NVIDIA/warp]
+6. lusor-ai / lusor [URL:https://github.com/lusor-ai/lusor]
+7. google / or-tools [URL:https://github.com/google/or-tools]
+8. yushui2022 / Moltskin-Browser [URL:https://github.com/yushui2022/Moltskin-Browser]
+9. Panniantong / Agent-Reach [URL:https://github.com/Panniantong/Agent-Reach]
+10. opendatalab / MinerU [URL:https://github.com/opendatalab/MinerU]
+11. sergebulaev / linkedin-skills [URL:https://github.com/sergebulaev/linkedin-skills]
+
