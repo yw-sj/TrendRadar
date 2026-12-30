@@ -1,0 +1,18 @@
+github
+1. cursor / plugins [URL:https://github.com/cursor/plugins]
+2. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+3. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+4. OpenBMB / VoxCPM [URL:https://github.com/OpenBMB/VoxCPM]
+5. pbakaus / impeccable [URL:https://github.com/pbakaus/impeccable]
+6. BitterSecurity / Decepticon [URL:https://github.com/BitterSecurity/Decepticon]
+7. infiniflow / ragflow [URL:https://github.com/infiniflow/ragflow]
+8. thisnick / agent-wechat [URL:https://github.com/thisnick/agent-wechat]
+9. coreyhaines31 / marketingskills [URL:https://github.com/coreyhaines31/marketingskills]
+10. opendatalab / MinerU [URL:https://github.com/opendatalab/MinerU]
+11. firecrawl / firecrawl [URL:https://github.com/firecrawl/firecrawl]
+12. obra / superpowers [URL:https://github.com/obra/superpowers]
+13. physicsdolphin / nv-uefi-unlocker [URL:https://github.com/physicsdolphin/nv-uefi-unlocker]
+14. yushui2022 / Moltskin-Browser [URL:https://github.com/yushui2022/Moltskin-Browser]
+15. NousResearch / hermes-agent [URL:https://github.com/NousResearch/hermes-agent]
+16. togg53192-cmd / jailbreaks [URL:https://github.com/togg53192-cmd/jailbreaks]
+
