@@ -1,0 +1,13 @@
+github
+1. 0x0funky / agent-sprite-forge [URL:https://github.com/0x0funky/agent-sprite-forge]
+2. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+3. KeygraphHQ / shannon [URL:https://github.com/KeygraphHQ/shannon]
+4. opendatalab / MinerU [URL:https://github.com/opendatalab/MinerU]
+5. soxoj / maigret [URL:https://github.com/soxoj/maigret]
+6. firecrawl / firecrawl [URL:https://github.com/firecrawl/firecrawl]
+7. shinyobjectz / raea [URL:https://github.com/shinyobjectz/raea]
+8. hatchet-dev / hatchet [URL:https://github.com/hatchet-dev/hatchet]
+9. bytedance / deer-flow [URL:https://github.com/bytedance/deer-flow]
+10. physicsdolphin / nv-uefi-unlocker [URL:https://github.com/physicsdolphin/nv-uefi-unlocker]
+11. OpenBMB / MiniCPM-o [URL:https://github.com/OpenBMB/MiniCPM-o]
+
