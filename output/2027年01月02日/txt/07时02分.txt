@@ -1,0 +1,17 @@
+github
+1. physicsdolphin / nv-uefi-unlocker [URL:https://github.com/physicsdolphin/nv-uefi-unlocker]
+2. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+3. firecrawl / firecrawl [URL:https://github.com/firecrawl/firecrawl]
+4. t8y2 / motty [URL:https://github.com/t8y2/motty]
+5. AlexsJones / llmfit [URL:https://github.com/AlexsJones/llmfit]
+6. OpenBMB / MiniCPM-o [URL:https://github.com/OpenBMB/MiniCPM-o]
+7. KeygraphHQ / shannon [URL:https://github.com/KeygraphHQ/shannon]
+8. soxoj / maigret [URL:https://github.com/soxoj/maigret]
+9. google / osv-scanner [URL:https://github.com/google/osv-scanner]
+10. LadybirdBrowser / ladybird [URL:https://github.com/LadybirdBrowser/ladybird]
+11. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+12. huggingface / speech-to-speech [URL:https://github.com/huggingface/speech-to-speech]
+13. hatchet-dev / hatchet [URL:https://github.com/hatchet-dev/hatchet]
+14. NVIDIA / SkillEvaluator [URL:https://github.com/NVIDIA/SkillEvaluator]
+15. DavidHDev / react-bits [URL:https://github.com/DavidHDev/react-bits]
+
