@@ -1,0 +1,17 @@
+github
+1. physicsdolphin / nv-uefi-unlocker [URL:https://github.com/physicsdolphin/nv-uefi-unlocker]
+2. soxoj / maigret [URL:https://github.com/soxoj/maigret]
+3. NVIDIA / SkillEvaluator [URL:https://github.com/NVIDIA/SkillEvaluator]
+4. firecrawl / firecrawl [URL:https://github.com/firecrawl/firecrawl]
+5. hatchet-dev / hatchet [URL:https://github.com/hatchet-dev/hatchet]
+6. mattpocock / skills [URL:https://github.com/mattpocock/skills]
+7. shinyobjectz / raea [URL:https://github.com/shinyobjectz/raea]
+8. LadybirdBrowser / ladybird [URL:https://github.com/LadybirdBrowser/ladybird]
+9. AlexsJones / llmfit [URL:https://github.com/AlexsJones/llmfit]
+10. anefzaoui / misterdownloadmanager [URL:https://github.com/anefzaoui/misterdownloadmanager]
+11. storytold / craft-anything [URL:https://github.com/storytold/craft-anything]
+12. stanfordnlp / dspy [URL:https://github.com/stanfordnlp/dspy]
+13. monicahq / monica [URL:https://github.com/monicahq/monica]
+14. t8y2 / motty [URL:https://github.com/t8y2/motty]
+15. unslothai / unsloth [URL:https://github.com/unslothai/unsloth]
+
